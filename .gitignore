@@ -1,0 +1,9 @@
+*.pyc
+__pycache__/
+.env
+*.tgz
+*.zip
+*.tar.gz
+.airflow/
+logs/
+staging/
