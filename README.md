@@ -12,8 +12,6 @@
 5. [DAG & Task Details](#dag--task-details)
 6. [Data Flow](#data-flow)
 7. [Troubleshooting](#troubleshooting)
-8. [Contributing](#contributing)
-9. [License](#license)
 
 ---
 
